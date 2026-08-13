@@ -86,7 +86,7 @@ export default function About() {
       <section style={styles.ctaCard}>
         <h2 style={styles.ctaTitle}>Ready to Start Your Fitness Journey?</h2>
         <p style={styles.ctaText}>Book a free facility tour or consult with one of our master coaches today.</p>
-        <Link to="/Moredetails" style={{ textDecoration: 'none' }}>
+        <Link to="/MoreDetails" style={{ textDecoration: 'none' }}>
   <button style={styles.ctaBtn}>More Details</button>
 </Link>
       </section>
